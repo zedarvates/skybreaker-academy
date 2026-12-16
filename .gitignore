@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/academy.py
+!/test_academy.py
+!/README.md
+!/requirements.txt
+!/LICENSE
+!/example.json
